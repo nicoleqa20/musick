@@ -2,6 +2,7 @@
 
 # dependencies
 node_modules/
+.npm-cache/
 
 # Expo
 .expo/
@@ -11,8 +12,12 @@ expo-env.d.ts
 
 # Native
 .kotlin/
+.gradle/
+.gradle-user-home/
+.gradle-user-home-*/
 *.orig.*
 *.jks
+*.keystore
 *.p8
 *.p12
 *.key
@@ -38,4 +43,14 @@ yarn-error.*
 
 # generated native folders
 /ios
-/android
+
+# Android build outputs and local caches
+/android/.gradle/
+/android/build/
+/android/app/build/
+
+# Local instrument separation data
+/tools/local-separator/jobs/*
+/tools/local-separator/uploads/*
+!/tools/local-separator/jobs/.gitkeep
+!/tools/local-separator/uploads/.gitkeep
